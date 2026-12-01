@@ -1,0 +1,1 @@
+var i=[[/á/g,`a`],[/â/g,`a`],[/é/g,`e`],[/è/g,`e`],[/í/g,`i`],[/ì/g,`i`],[/ó/g,`o`],[/ú/g,`u`],[/ü/g,`u`],[/ç/g,`c`]];function o(e){let n=String(e??``).toLowerCase();for(let[r,t]of i)n=n.replace(r,t);return n}function l(e,n){let r=o(e);return o(n).split(/\s+/).filter(Boolean).every(t=>r.includes(t))}export{o as n,l as t};
