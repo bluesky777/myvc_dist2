@@ -1,0 +1,1 @@
+import{t as l}from"./chunk-DYeAKhdM.js";import{r as Gn}from"./chunk-BLcLg4gy.js";var r=Gn.prototype;var a=r.updateListOfContainerItem;function s(n,t){return n.trim()!==``&&l(String(t??``),n)}r.updateListOfContainerItem=function(){let n=this.nzFilterOption;this.nzFilterOption=(t,i)=>n(t,i)||s(t,i?.nzLabel);try{a.call(this)}finally{this.nzFilterOption=n}};
