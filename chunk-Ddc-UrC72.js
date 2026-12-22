@@ -1,0 +1,1 @@
+import{u as C,ui as ue}from"./chunk-CJFC39tU.js";import{t as c}from"./chunk-e7Hb8t_y.js";var i=class n{api=C(c);deGrupo(t,r){return this.api.put(`notas-actuales-alumnos/${t}`,r)}static ɵfac=function(r){return new(r||n)};static ɵprov=ue({token:n,factory:n.ɵfac,providedIn:`root`})};export{i as t};

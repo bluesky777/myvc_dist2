@@ -1,0 +1,1 @@
+import{u as C,ui as ue}from"./chunk-CJFC39tU.js";import{t as c}from"./chunk-e7Hb8t_y.js";var p=class e{api=C(c);RECURSO=`buscar`;porCampo(r,o){return this.api.put(`${this.RECURSO}/por-${r}`,{texto_a_buscar:o})}static ɵfac=function(o){return new(o||e)};static ɵprov=ue({token:e,factory:e.ɵfac,providedIn:`root`})};export{p as t};

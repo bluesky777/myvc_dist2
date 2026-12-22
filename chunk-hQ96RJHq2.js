@@ -1,0 +1,1 @@
+import{u as C,ui as ue}from"./chunk-CJFC39tU.js";import{t as c}from"./chunk-e7Hb8t_y.js";var p=`promovidos`;var i=class o{api=C(c);calcularGrupo(r){return this.api.put(`${p}/calcular-grupo`,r)}static ɵfac=function(n){return new(n||o)};static ɵprov=ue({token:o,factory:o.ɵfac,providedIn:`root`})};export{i as t};

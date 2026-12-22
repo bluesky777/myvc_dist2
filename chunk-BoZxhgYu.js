@@ -1,0 +1,1 @@
+import{Rn as bi,Vn as cC,ui as ue}from"./chunk-CJFC39tU.js";var c=class a{permisos=bi({edicion:`myvc`,puedeHablarConMyvc:!0,marca:null}).asReadonly();marca=cC(()=>this.permisos().marca);static ɵfac=function(i){return new(i||a)};static ɵprov=ue({token:a,factory:a.ɵfac})};export{c as t};

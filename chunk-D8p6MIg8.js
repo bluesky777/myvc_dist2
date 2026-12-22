@@ -1,0 +1,1 @@
+import{u as C,ui as ue}from"./chunk-CJFC39tU.js";import{t as c}from"./chunk-e7Hb8t_y.js";var a=`notas-perdidas`;var i=class n{api=C(c);deProfesor(o){return this.api.put(`${a}/profesor-grupos`,o)}todos(o){return this.api.put(`${a}/todos`,o)}static ɵfac=function(s){return new(s||n)};static ɵprov=ue({token:n,factory:n.ɵfac,providedIn:`root`})};export{i as t};

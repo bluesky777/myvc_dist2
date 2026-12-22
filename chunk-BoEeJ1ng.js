@@ -1,0 +1,1 @@
+import{Rn as bi,ui as ue}from"./chunk-CJFC39tU.js";var e=class a{apuntado=bi(null);mensaje=this.apuntado.asReadonly();apuntar(t){this.apuntado.set(t)}limpiar(){this.apuntado.set(null)}static ɵfac=function(i){return new(i||a)};static ɵprov=ue({token:a,factory:a.ɵfac,providedIn:`root`})};export{e as t};
