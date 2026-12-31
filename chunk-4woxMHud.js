@@ -1,0 +1,1 @@
+import{u as C,ui as ue}from"./chunk-CJFC39tU.js";import{i as m}from"./chunk-78HWKyfd2.js";import{t as M}from"./chunk-aKI8VNgW.js";var n=class r{modal=C(m);confirmar(o){return this.modal.abrir({componente:M,size:o.size,datos:o,autoFocus:`dialog`})}static ɵfac=function(c){return new(c||r)};static ɵprov=ue({token:r,factory:r.ɵfac,providedIn:`root`})};export{n as t};
