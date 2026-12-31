@@ -1,1 +1,0 @@
-import{u as C,ui as ue}from"./chunk-CJFC39tU.js";import{t as h}from"./chunk-Bfp_lBwW.js";import{t as i}from"./chunk-CVxoY1Sz.js";var n=class r{api=C(i);cache=h(()=>this.api.listar());contratados(){return this.cache.obtener()}static ɵfac=function(i){return new(i||r)};static ɵprov=ue({token:r,factory:r.ɵfac,providedIn:`root`})};export{n as t};
